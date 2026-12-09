@@ -24,6 +24,13 @@
         redir https://access.secret-studio.ru{uri} 308
     }
 
+    @burime {
+        host burime.secret-studio.ru
+    }
+    handle @burime {
+        redir https://burime.secret-studio.ru{uri} 308
+    }
+
     @admin_http {
         host admin.secret-studio.ru
         remote_ip 10.250.100.0/24 10.250.101.0/24
@@ -333,6 +340,26 @@ https://admin.secret-studio.ru {
     }
     handle @trusted_admin_api {
         reverse_proxy 10.71.100.83:18080
+    }
+
+    handle {
+        respond "not found" 404
+    }
+}
+
+https://burime.secret-studio.ru {
+    header {
+        Cache-Control "no-store"
+        X-Content-Type-Options "nosniff"
+        X-Robots-Tag "noindex, nofollow"
+    }
+
+    @probe {
+        method GET
+        path /healthz /version /ws/probe
+    }
+    handle @probe {
+        reverse_proxy 10.71.100.87:18080
     }
 
     handle {
