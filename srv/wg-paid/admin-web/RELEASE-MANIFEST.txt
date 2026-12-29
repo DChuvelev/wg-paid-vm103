@@ -1,34 +1,26 @@
-source_commit=f467949dfd9c6a9f55e1f2b6c484c3271ccd6bb8
-source_tree=4f6d70d3fa9d8d8352eedf72bf2fdde5678116d6
-parent_commit=604fda04b59551357f3cde9eac91979da9c4725a
+source_commit=f38f89093bb914f37dd01ab15234b1f3c7476080
+source_tree=595e4ae7a18e0de1489139446f07654322fdf081
+parent_commit=f467949dfd9c6a9f55e1f2b6c484c3271ccd6bb8
 repository=DChuvelev/wg-paid-web
-branch=codex/cm1e-physical-capacity-ui-r01
+branch=codex/cloud-02-admin-port-summary
 node=24.20.0
 npm=11.19.0
 package_lock_sha256=d3a1a9caa2478061ce08d2d70355b89a250f4450b930552f57e40799f7343dd9
 openapi_raw_sha256=afecc2fd3f96ede76887e6893511cc80430e048adf39e39b42a0ce4f1a5b6294
 openapi_canonical_sha256=f98d535afc4f8c9e1e808c2bd6db3f9b363e18f85b6787171ff9d437752459e1
-openapi_source=source_derived_CM1C_live_full_canonical_gate_before_apply
-backend_source_commit=62cf97765e1328aede64ad52f6eb0349ad11b300
-aggregate_build_sha256=21920f326a7888cbe6b40daf9bdf58467d2112bde3f803a19678d83d47651b85
-aggregate_algorithm=SHA256(sorted UTF-8/LF sha256  relative_path  size asset records; MANIFEST excluded)
-source_inventory_sha256=6ed656be8212b3f52d86c38a43dfcd23293f796193b042df8a4bb94221807025
-dist_inventory_sha256=21920f326a7888cbe6b40daf9bdf58467d2112bde3f803a19678d83d47651b85
+aggregate_build_sha256=01a669ab4fb2167bd3a76529da6102a1f64c58bf9d6fec8a3ab01d79496a243a
+source_inventory_sha256=d783ff8ec4cae2c62ca269300cfda4ccd8828064af9f222646adc6023852cab0
+dist_inventory_sha256=8392182b3513c219b1f2d67900e0a61fe232bab5ec2f023f744469d5019dec1e
 source_file_count=279
-npm_ci=PASS (Codex evidence)
-typecheck=FAIL 24 inherited identical diagnostics; Admin/source-only PASS (Codex evidence)
-lint=PASS (Codex evidence)
-full_test_result=PASS 702/702 (Codex evidence)
-targeted_tests=PASS 93/93 (Codex evidence)
-build=PASS (13 static files; two byte-identical builds, Codex evidence independently matched to handoff)
-access_byte_identity=PASS 10/10 current VM103 independently verified; live Access root untouched
+npm_ci=PASS
+typecheck=Admin PASS; full RC2 with 24 identical parent Access diagnostics
+lint=PASS
+full_test_result=FAIL 701/705 in first run; same three failures on parent and candidate retry; fourth passed both retries
+targeted_tests=PASS 38/38; Chromium desktop and mobile 4/4
+access_byte_identity=PASS 10/10
+browser_local=PASS Chromium desktop and mobile
 production_browser_acceptance=POST_DEPLOY
-production_deployment=NOT_PERFORMED_AT_BUILD
-installation_step=STEP_050M07_CM1E_R01_VM103_PHYSICAL_CAPACITY_UI
-git_tracked_source_tree=VERIFIED
-git_source_commit=f467949dfd9c6a9f55e1f2b6c484c3271ccd6bb8
-git_source_tree=4f6d70d3fa9d8d8352eedf72bf2fdde5678116d6
-hand_off_zip_sha256=40c4b7aefe63b02ab75b79493d106703a8d1664fe76393f33dd775e6f8c96d09
+installation_step=STEP_050M07_CLOUD02_R01_VM103_ADMIN_PORT_SUMMARY
 files:
 access-web/assets/HelpCard-BMtWnMFE.js size=56810 sha256=3bb4c44b5ebe205640eb673508c437967564dc0f7654503c6929f62634a06a3b
 access-web/assets/HelpCard-Dt7kPrnk.css size=236 sha256=bd96188f9cc0d466c6ad539b4b48b0945baa3577d0302703c0cb559c7c7e1cdb
@@ -40,6 +32,6 @@ access-web/assets/index-C6rzpB_m.js size=473453 sha256=4d36c68e38fc63da4f19d50fa
 access-web/assets/index-D2o6ywHP.css size=19711 sha256=26d1b6007181672e31740d86c480ad6934b683dcc3636a3b08033600cab15103
 access-web/assets/publicOffer-DdRJsPlc.js size=15136 sha256=781a05c811fcaabcf4af1fa7ad8644c329eb78fcac6470ffe398f202c979639f
 access-web/index.html size=363 sha256=151838e67a482d19f12d542cb0d452a42410a2dcc0059d6dc8e3ff49be19f224
-admin-web/assets/index-BtuQVDsV.js size=543491 sha256=857aa5fb159d0d8c3c2f7b061888396d24997549bfb1dbd242199e0c19e84de9
-admin-web/assets/index-au6qv4du.css size=55785 sha256=01193dd9703bbadccdaaa65d0df12521e26ee756003909ad7ac732ec9d34b434
-admin-web/index.html size=463 sha256=28c3ae9330e1d9f6ba4e59705caa0e5a9287f5625f689d067f03718814790dfd
+admin-web/assets/index-DshlATG1.js size=545415 sha256=e9561182352fdcf812bc0f0a20206eb8c0da14fc96410a337355840eb21d73ba
+admin-web/assets/index-MTRMrGNj.css size=56059 sha256=217b9fecdedc8a95e046d47fd16ac0df5fb8a70dd4193a6a9ecf7b33116c0915
+admin-web/index.html size=463 sha256=50773b21307869511cd107dad1b5ac210117bbc4fda8381d056f2076d1d31fdc
